@@ -82,6 +82,15 @@ const Navbar = ({ setFilter }) => {
             </form>
             <ul className="navbar-nav ms-auto mb-lg-0 ">
               <li className="nav-item">
+                <NavLink
+                 to="/blog"
+                  style={{ color: "#7355F7", fontWeight: "bold" }}
+                  className=" nav-link"
+                >
+                  Blog
+                </NavLink>                 
+              </li>
+              <li className="nav-item">
                 <a
                   href="#about"
                   style={{ color: "#7355F7", fontWeight: "bold" }}

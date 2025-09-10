@@ -33,6 +33,7 @@ import TaskDetail from "./component/Admin/TaskDetail";
 import Training from "./component/Admin/Training";
 import VideoDetail from "./component/Admin/VideoDetail";
 import BuildTools from "./component/BuildTools/BuildTools";
+import Blog from "./component/Blog/Blog";
 
 function App() {
   const [currentUser, setCurrentUser] = useState(
@@ -45,6 +46,7 @@ function App() {
           <Routes>
             <Route path="" element={<Banner />} />
             <Route path="/login" element={<LoginModal />} />
+            <Route path="/blog" element={<Blog/>} />
 
             <Route
               element={
